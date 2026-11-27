@@ -1,0 +1,6 @@
+{
+  "name": "SPAM REVIEW DETECTOR",
+  "description": "An intelligent NLP-powered platform that analyzes customer reviews, detects suspicious patterns, and helps identify genuine feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
